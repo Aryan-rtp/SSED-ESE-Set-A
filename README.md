@@ -103,7 +103,6 @@ docker login -u arprtp
 | Prometheus (9090) | `https://laughing-cod-5grjvjpxv4pq2r9-9090.app.github.dev` |
 | Grafana (3001, admin / admin123) | `https://laughing-cod-5grjvjpxv4pq2r9-3001.app.github.dev` |
 
-_Replace `192.168.49.2` and `laughing-cod-5grjvjpxv4pq2r9` with the values shown by `minikube ip` and the Codespaces PORTS tab._
 
 ---
 
