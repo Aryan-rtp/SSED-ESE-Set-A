@@ -96,14 +96,14 @@ docker login -u arprtp
 
 | What | URL |
 |---|---|
-| Ingress (inside Codespace) | `http://<minikube ip>/` |
-| NodePort (inside Codespace) | `http://<minikube ip>:30080/` |
-| Frontend (browser, port-forward 8080) | `https://<codespace-name>-8080.app.github.dev` |
-| Frontend via Ingress controller (8081) | `https://<codespace-name>-8081.app.github.dev` |
-| Prometheus (9090) | `https://<codespace-name>-9090.app.github.dev` |
-| Grafana (3001, admin / admin123) | `https://<codespace-name>-3001.app.github.dev` |
+| Ingress (inside Codespace) | `http://192.168.49.2/` |
+| NodePort (inside Codespace) | `http://192.168.49.2:30080/` |
+| Frontend (browser, port-forward 8080) | `https://laughing-cod-5grjvjpxv4pq2r9-8080.app.github.dev` |
+| Frontend via Ingress controller (8081) | `https://laughing-cod-5grjvjpxv4pq2r9-8081.app.github.dev` |
+| Prometheus (9090) | `https://laughing-cod-5grjvjpxv4pq2r9-9090.app.github.dev` |
+| Grafana (3001, admin / admin123) | `https://laughing-cod-5grjvjpxv4pq2r9-3001.app.github.dev` |
 
-_Replace `<minikube ip>` and `<codespace-name>` with the values shown by `minikube ip` and the Codespaces PORTS tab._
+_Replace `192.168.49.2` and `laughing-cod-5grjvjpxv4pq2r9` with the values shown by `minikube ip` and the Codespaces PORTS tab._
 
 ---
 

@@ -11,9 +11,9 @@
 - Exposure: Ingress `bookstore-ingress` (nginx) + NodePort 30080
 
 ## Application URL
-- Ingress: `http://<minikube ip>/`
-- Browser (port-forward): `https://<codespace-name>-8080.app.github.dev`
-- Grafana: `https://<codespace-name>-3001.app.github.dev` · Prometheus: `https://<codespace-name>-9090.app.github.dev`
+- Ingress: `http://192.168.49.2/`
+- Browser (port-forward): `https://laughing-cod-5grjvjpxv4pq2r9-8080.app.github.dev`
+- Grafana: `https://laughing-cod-5grjvjpxv4pq2r9-3001.app.github.dev` · Prometheus: `https://laughing-cod-5grjvjpxv4pq2r9-9090.app.github.dev`
 
 ## Completed tasks
 **Q1**
